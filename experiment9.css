@@ -1,0 +1,62 @@
+
+body {
+    font-family: Arial;
+    background-color: #f5f5f5;
+    margin: 20px;
+}
+
+.heading {
+    text-align: center;
+    color: darkblue;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    padding: 20px;
+    border: 2px solid gray;
+    background-color: white;
+}
+
+.product {
+    background-color: white;
+    text-align: center;
+    padding: 15px;
+    border: 1px solid lightgray;
+    box-shadow: 2px 2px 5px lightgray;
+}
+
+.image {
+    background-color: lightblue;
+    padding: 20px;
+    color: darkblue;
+}
+
+.product h3 {
+    color: darkblue;
+}
+
+.product p {
+    font-size: 13px;
+}
+
+.product b {
+    color: green;
+}
+
+/* Tablet View */
+
+@media (max-width: 1024px) {
+    .container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile View */
+
+@media (max-width: 600px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+}

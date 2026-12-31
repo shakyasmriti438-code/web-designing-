@@ -1,0 +1,59 @@
+
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: white;
+}
+
+.navbar {
+    background-color: #222222;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.menu {
+    display: flex;
+    gap: 20px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+}
+
+.buttons a {
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+}
+
+h2 {
+    margin-bottom: 5px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .buttons {
+        margin-top: 5px;
+    }
+}
